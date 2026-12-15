@@ -3,3 +3,4 @@ __pycache__/
 
 src/bin/*
 !src/bin/.gitkeep
+venv/
